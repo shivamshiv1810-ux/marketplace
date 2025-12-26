@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-outfit), sans-serif !important;
+
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+.custom-tabview .p-tabview-nav {
+  background: none !important;
+  border: none !important;
+  gap: 40px !important;
+  flex-wrap: wrap !important;
+  padding: 0 !important;
+}
+
+.custom-tabview .p-tabview-nav .p-tabview-ink-bar {
+  display: none !important;
+}
+
+.custom-tabview .p-tabview-nav li {
+  margin: 0 !important;
+}
+
+.custom-tabview .p-tabview-nav li .p-tabview-nav-link {
+  background: transparent !important;
+  font-weight: 400 !important;
+  border: none !important;
+  border-bottom: none !important;
+  color: #999999 !important;
+  padding: 0 20px 14px 20px !important;
+  margin: 0 !important;
+  transition: none !important;
+  font-size: 16px !important;
+}
+
+.custom-tabview .p-tabview-nav li .p-tabview-nav-link:hover {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: none !important;
+}
+
+.custom-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+  color: #181818 !important;
+  font-weight: 400 !important;
+  border: none !important;
+  border-bottom: 2px solid #0b7c68 !important;
+  padding: 0 20px 14px 20px !important;
+  margin: 0 !important;
+  background: transparent !important;
+  font-size: 16px !important;
+}
+
+.p-checkbox-box[data-p-highlight="true"] {
+  background-color: #0B7C68;
+  border: none;
+}
+
+.p-checkbox-box[data-p-highlight="true"] .p-checkbox-icon {
+  color: white;
+}

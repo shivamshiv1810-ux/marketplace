@@ -1,0 +1,272 @@
+{
+  "logInLabel": {
+    "email": "E-post",
+    "password": "Passord"
+  },
+  "logInPageConstants": {
+    "logIntoYourAccount": "Velkommen tilbake!",
+    "enterYourEmailAndPasswordToLogIn": "Skriv inn detaljene dine for å logge inn.",
+    "doNotHaveAnAccount": "Har du ikke en konto?",
+    "forgotPassword": "Glemt passord?",
+    "adminAccessDenied": "Tilgang nektet.",
+    "logIn": "Logg inn nå",
+    "registerNow": "Registrer deg nå",
+    "logo": "LOGO",
+    "copyWright": "© 2025. Alle rettigheter forbeholdt.",
+    "privacyPolicy": "Personvernpolicy",
+    "termsConditions": "Vilkår og betingelser",
+    "authPageImageAlt": "Illustrasjon av mennesker som håndhilser",
+    "loginAsProfessional": "Logg inn som Profesjonell",
+    "loginToBrowseProjectsAndManageOffers": "Logg inn for å bla gjennom Prosjekter og administrere tilbud.",
+    "registerAsProfessional": "Registrer deg som Profesjonell"
+  },
+  "registerLabel": {
+    "name": "Navn",
+    "businessName": "Bedriftsnavn",
+    "phoneNumber": "Telefonnummer",
+    "createYourPassword": "Lag ditt passord",
+    "createPassword": "Lag passord",
+    "doYouWantToCancel": "Vil du avbryte?",
+    "areYouSure": "Når du avbryter registreringen, må du starte på nytt senere. Er du sikker på at du vil avbryte?",
+    "cancelRegistration": "Avbryt registrering",
+    "noContinue": "Nei, fortsett",
+    "yesCancel": "Ja, avbryt",
+    "login": "Logg inn",
+    "selectServiceAreas": "Velg Tjenesteområder",
+    "selectServiceCategories": "Velg Tjenestekategorier"
+  },
+
+  "registerPageConstants": {
+    "createYourAccount": "Opprett kontoen din",
+    "enterYourDetailsToCreateAnAccount": "Skriv inn detaljene dine for å registrere deg.",
+    "alreadyHaveAnAccount": "Har du allerede en konto?"
+  },
+  "verifyOTPPageConstants": {
+    "enterCode": "Skriv inn kode",
+    "enterTheVerificationCodeSentToYourEmail": "Vi har sendt en verifiseringskode til abc*******@gmail.com. Skriv inn koden for å bekrefte deg selv og tilbakestille passordet ditt.",
+    "didNotReceiveTheCode": "Fikk du ikke koden?",
+    "resendCode": "Send på nytt nå",
+    "sendVerificationCode": "Send verifiseringskode",
+    "code": "Kode"
+  },
+  "forgotPasswordPageConstants": {
+    "forgotYourPassword": "Har du glemt passordet ditt?",
+    "enterYourRegisteredEmail": "Skriv inn den registrerte e-posten din for å motta en verifikasjonskode for en sikker innlogging.",
+    "doYouRememberYourPassword": "Husker du passordet ditt?"
+  },
+
+  "resetPasswordPageConstants": {
+    "resetYourPassword": "Tilbakestill passordet ditt",
+    "newPasswordValidation": "Det nye passordet ditt må være minst 8 tegn.",
+    "resetPassword": "Oppdater passord"
+  },
+  "passwordResetSuccessConstants": {
+    "passwordResetSuccessful": "Passord endret?",
+    "yourPasswordHasBeenSuccessfullyUpdated": "Passordet ditt har blitt oppdatert."
+  },
+  "homeHeaderConstants": {
+    "becomeAProfessional": "Bli en Profesjonell",
+    "postAProject": "Publiser et Prosjekt"
+  },
+  "homePageConstants": {
+    "postAProjectFree": "Publiser et Prosjekt - Det er Gratis",
+    "findTrustedProfessionals": "Finn Pålidelige Fagfolk for Ethvert Hjemmeprosjekt",
+    "projectDescription": "Beskriv prosjektet ditt i noen få steg og få tilbud fra kvalifiserte fagfolk i ditt område. Det er helt gratis og uforpliktende.",
+    "satisfiedClients": "Fornøyde kunder",
+    "rating": "Vurdering",
+    "heroSectionMenImageAlt": "Profesjonell entreprenør som arbeider med hjemmeprosjekt",
+    "heroSectionShapeImageAlt": "Dekorativt formelement",
+    "howItWorks": "Slik Fungerer Det",
+    "whatDoYouNeedForYourHelp": "Hva trenger du hjelp med?",
+    "popularServices": "Populære Tjenester",
+    "popularServicesDescription": "Skal du starte på et stort prosjekt eller en liten oppgave? Publiser prosjektet og få tilbud fra relevante bedrifter og håndverkere - eller bruk søkefunksjonen for å finne riktig bedrift for deg!",
+    "whyUseOurPlatform": "Hvorfor Bruke Vår Plattform?",
+    "findTheRightBusinessForYourProject": "Finn riktig bedrift for prosjektet ditt!",
+    "verifiedProfessionals": "Verifiserte Fagfolk",
+    "compareOffersEasily": "Sammenlign Tilbud Enkelt",
+    "freeAndNonBinding": "Gratis & Uforpliktende",
+    "secureCommunication": "Sikker Kommunikasjon",
+    "findBusinesses": "Finn Bedrifter",
+    "whyUseOurPlatformMenImageAlt": "Bygningsarbeider med verktøy",
+    "whyUseOurPlatformMenImageLeftShapeAlt": "Dekorativt formelement til venstre",
+    "whyUseOurPlatformMenImageRightShapeAlt": "Dekorativt formelement til høyre",
+    "whatCustomersSay": "Hva Kunder Sier",
+    "whatCustomersSayDescription": "Skal du starte på et stort prosjekt eller en liten oppgave? Publiser prosjektet og få tilbud fra relevante bedrifter og håndverkere - eller bruk søkefunksjonen for å finne riktig bedrift for deg!",
+    "areYouAProfessional": "Er Du en Profesjonell?",
+    "getNewCustomersEveryDay": "Få Nye Kunder Hver Dag.",
+    "professionalBannerDescription": "Tilby tjenestene dine, søk på relevante prosjekter, og voks virksomheten din med kvalifiserte ledetråder.",
+    "registerAsAProfessional": "Registrer Deg som Profesjonell",
+    "professionalBannerMenImageAlt": "Profesjonell arbeider i sikkerhetsutstyr",
+    "professionalBannerShapeImageAlt": "Dekorative bølgelinjer",
+    "frequentlyAskedQuestions": "Ofte Stilte Spørsmål",
+    "inspirationGoodAdviceAndNews": "Inspirasjon, Gode Råd og Nyheter"
+  },
+  "validation": {
+    "required": "{{field}} er påkrevd.",
+    "format": "{{field}} er ugyldig.",
+    "placeholder": "Skriv inn {{field}}",
+    "selectPlaceholder": "Velg {{field}}",
+    "passwordMatch": "Passordene samsvarer ikke"
+  },
+  "sidebarConstants": {
+    "dashboard": "Dashbord",
+    "profile": "Profil",
+    "settings": "Innstillinger",
+    "logout": "Logg ut",
+    "myProjects": "Mine prosjekter",
+    "messages": "Meldinger",
+    "projects": "Prosjekter",
+    "myOffers": "Mine tilbud"
+  },
+  "dashboardHeaderPageConstants": {
+    "headerCardTitleActiveProjects": "Aktive prosjekter",
+    "headerCardTitleTotalOffers": "Totalt antall tilbud",
+    "headerCardTitleCompleted": "Fullført"
+  },
+  "dashboardCardConstants": {
+    "dashboardNewProjectButtonText": "Publiser nytt prosjekt",
+    "dashboardCardDatePosted": "Postet:",
+    "dashboardCardButtonText": "Se detaljer",
+    "dashboardCardNoActiveProject": "Ingen aktive prosjekter",
+    "dashboardNoProjectImageAlt": "Legg til prosjektbilde"
+  },
+  "projectDetailProfessionalProfileConstants": {
+    "bannerImageAlt": "Bannerbilde for profesjonell profil",
+    "profileImageAlt": "Profilbilde for profesjonell profil",
+    "servicesOffered": "Tjenester tilbudt",
+    "workAreas": "Arbeidsområder",
+    "sendMessage": "Send melding",
+    "totalReviews": "Totale vurderinger",
+    "averageRating": "Gjennomsnittlig vurdering",
+    "completedJobs": "Fullførte jobber",
+    "reviews": "vurderinger",
+    "portfolio": "Portefølje",
+    "review": "Vurdering"
+  },
+  "commonConstants": {
+    "back": "Tilbake",
+    "next": "Neste",
+    "submit": "Send inn",
+    "errorOccurred": "En feil oppstod.",
+    "accessDenied": "Tilgang nektet",
+    "accessDeniedMessage": "Du har ikke tilgang til denne siden.",
+    "cancel": "Kansellere"
+  },
+  "profilePageConstants": {
+    "upload": "Last opp",
+    "edit": "Rediger",
+    "saveChanges": "Lagre endringer",
+    "phone": "Telefon",
+    "city": "By",
+    "selectCity": "Velg"
+  },
+  "settingsPageConstants": {
+    "changePassword": {
+      "title": "Bytt passord",
+      "oldPassword": "Gammelt passord",
+      "newPassword": "Nytt passord",
+      "confirmNewPassword": "Bekreft nytt passord",
+      "update": "Oppdater"
+    },
+    "notifications": "Varsler",
+    "notificationsOffer": {
+      "title": "Tilbud",
+      "description": "Få varsel når en fagperson gir et tilbud på prosjektet ditt."
+    },
+    "notificationsMessage": {
+      "title": "Melding",
+      "description": "Få varsel når noen sender melding."
+    },
+    "notificationsProjectCompleted": {
+      "title": "Prosjekt fullført",
+      "description": "Få varsel når prosjektet er fullført."
+    }
+  },
+  "projectDetailsPageConstants": {
+    "receivedOfferTitle": "Mottatte tilbud",
+    "offerPrice": "Tilbudspris",
+    "timeLine": "Tidslinje",
+    "acceptOfferButtonTitle": "Godta tilbud",
+    "chatButtonTitle": "Chat",
+    "reviewsTitle": "anmeldelser",
+    "editButtonTitle": "Redigere",
+    "descriptionTitle": "Beskrivelse",
+    "infoCardlocationTitle": "Sted",
+    "infoCardimagesAttached": "Bilder vedlagt",
+    "infoCardContactTitle": "Kontaktperson",
+    "infoCardViewButtonText": "Utsikt",
+    "statusCardProjectStatus": "Prosjektstatus",
+    "statusCardProjectAction": "Prosjekthandlinger",
+    "statusCardButtonCompletedText": "Merk som fullført",
+    "statusCardButtonContactProfessionalText": "Kontakt fagperson",
+    "projectDetailsUserIconAlt": "Prosjektbrukerikon",
+    "projectNumberPrefix": "Prosjekt #",
+    "images": "Bilder",
+    "pending": "Venter",
+    "cancel": "Avbryt",
+    "applyNow": "Søk nå",
+    "daySuffix": "dag",
+    "daysSuffix": "dager"
+  },
+  "createProjectPageConstants": {
+    "createProjectTitle": "Opprett et prosjekt",
+    "createProjectDescription": "Fullfør skjemaet for å motta tilbud fra fagfolk",
+    "selectServiceCategory": "Velg tjenestekategori",
+    "projectLocation": "Prosjektets plassering",
+    "contactDetails": "Kontaktopplysninger",
+    "projectDescriptionPageConstants": {
+      "projectTitle": "Prosjekttittel",
+      "projectDescription": "Prosjektbeskrivelse",
+      "projectImageUpload": "Last opp bilde",
+      "projectTitlePlaceholder": "f.eks. kjøkkenrenovering",
+      "projectDescriptionPlaceholder": "Beskriv prosjektet ditt i detalj...",
+      "projectUploadImagePlaceholder": "Klikk for å laste opp eller dra og slipp"
+    },
+    "projectLocationPageConstants": {
+      "streetAddress": "Gateadresse",
+      "postalCode": "Postnummer",
+      "addNewAddress": "Legg til ny adresse"
+    },
+    "contactDetailsPageConstants": {
+      "fullName": "Fullt navn",
+      "addNew": "Legg til ny",
+      "agreeTermsAndCondition": "Jeg godtar tjenestevilkårene og personvernerklæringen"
+    },
+    "HeaderConstants": {
+      "userImageAlt": "Profilbilde av bruker"
+    }
+  },
+  "subscriptionPageConstants": {
+    "subscriptionHeader": "Abonnementer",
+    "currentBalance": "Din nåværende saldo",
+    "choosePackage": "Velg en pakke",
+    "clips": "Klipp",
+    "perClip": "per klipp",
+    "sendRequestButtonText": "Send forespørsel",
+    "clipUsageHistory": "Brukshistorikk for klipp"
+  },
+  "projectsPageConstants": {
+    "filters": "Filtre",
+    "resetAll": "Tilbakestill alle",
+    "service": "Tjeneste",
+    "location": "Plassering",
+    "budgetRange": "Budsjettområde",
+    "sortBy": "Sorter etter",
+    "newestFirst": "Nyeste først",
+    "browseProjects": "Utforsk prosjekter",
+    "search": "Søk",
+    "welcome": "Velkommen,",
+    "yourCurrentBalance": "Din nåværende saldo",
+    "clips": "Klipp",
+    "buyMoreClips": "Kjøp flere klipp",
+    "footerCopyright": "© {{year}}. Alle rettigheter forbeholdt.",
+    "termsPrivacy": "Bruksvilkår | Personvernerklæring"
+  },
+  "myProjectsPageConstants": {
+    "myProjectsCardInProgress": "Pågår",
+    "myProjectsCardOpen": "Åpen",
+    "myProjectsCardAll": "Alle",
+    "myProjectsCardCompleted": "Fullført",
+    "myProjectsCardPending": "I påvente av"
+  }
+}
