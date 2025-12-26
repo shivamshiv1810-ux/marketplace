@@ -24,7 +24,6 @@ export interface BaseProfileTabProps {
     onClick: () => void;
     icon?: React.ReactNode;
   };
-  gap?: string;
 }
 
 export const ProfileTab: React.FC<BaseProfileTabProps> = ({
@@ -35,7 +34,6 @@ export const ProfileTab: React.FC<BaseProfileTabProps> = ({
   sidebarClassName = "",
   contentClassName = "",
   backButton,
-  gap = "gap-6",
 }) => {
   const [activeId, setActiveId] = useState(
     defaultActiveId || items[0]?.id || ""
@@ -62,46 +60,49 @@ export const ProfileTab: React.FC<BaseProfileTabProps> = ({
         </div>
       )}
 
-      <div className={classNames("flex flex-col h-full bg-whitePrimary", className)}>
-        <div className={classNames("flex flex-1 overflow-hidden", gap)}>
-          <div
-            className={classNames(
-              "w-64 flex-shrink-0 overflow-y-auto bg-whitePrimary border rounded-lg",
-              sidebarClassName
-            )}
-          >
-            <nav className="py-4">
-              <ul className="space-y-1 list-none p-0 m-0">
-                {items.map((item) => (
-                  <li key={item.id}>
-                    <BaseButton
-                      onClick={() => handleTabClick(item.id)}
-                      className={classNames(
-                        "w-full inline-flex items-start justify-start text-start px-4 py-3 gap-3 border-0 rounded-none transition-all",
-                        activeId === item.id
-                          ? "bg-deepTeal bg-opacity-5 text-deepTeal font-medium border-l-4"
-                          : "text-obsidianBlack bg-whitePrimary hover:bg-deepTeal hover:bg-opacity-5"
-                      )}
-                    >
-                      {item.icon && (
-                        <span className="flex-shrink-0">{item.icon}</span>
-                      )}
-                      <span>{item.label}</span>
-                    </BaseButton>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
+      <div
+        className={classNames(
+          "flex flex-1 overflow-hidden flex-col md:flex-row gap-[48px]",
+          className
+        )}
+      >
+        <div
+          className={classNames(
+            "w-full md:w-64 flex-shrink-0 overflow-y-visible md:overflow-y-auto bg-whitePrimary border border-deepTeal rounded-lg",
+            sidebarClassName
+          )}
+        >
+          <nav className="py-4">
+            <ul className="space-y-1 list-none p-0 m-0">
+              {items.map((item) => (
+                <li key={item.id}>
+                  <BaseButton
+                    onClick={() => handleTabClick(item.id)}
+                    className={classNames(
+                      "w-full inline-flex items-start justify-start text-start px-4 py-3 gap-3 border-0 rounded-none transition-all",
+                      activeId === item.id
+                        ? "bg-deepTeal bg-opacity-5 text-deepTeal font-medium border-l-4 border-deepTeal"
+                        : "text-obsidianBlack bg-whitePrimary hover:bg-deepTeal hover:bg-opacity-5"
+                    )}
+                  >
+                    {item.icon && (
+                      <span className="flex-shrink-0">{item.icon}</span>
+                    )}
+                    <span>{item.label}</span>
+                  </BaseButton>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
 
-          <div
-            className={classNames(
-              "flex-1 overflow-y-auto bg-whitePrimary border rounded-lg",
-              contentClassName
-            )}
-          >
-            {activeItem?.component}
-          </div>
+        <div
+          className={classNames(
+            "flex-1 w-full overflow-y-visible md:overflow-y-auto bg-whitePrimary border border-deepTeal rounded-lg",
+            contentClassName
+          )}
+        >
+          {activeItem?.component}
         </div>
       </div>
     </div>

@@ -1031,24 +1031,24 @@ export const CreateProjectPlusIcon = () => {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <g clipPath="url(#clip0_175_2524)">
+      <g opacity="0.5" clipPath="url(#clip0_1723_2417)">
         <path
-          d="M8 3.33337V12.6667"
-          stroke="white"
+          d="M8 3.33301V12.6663"
+          stroke="#181818"
           strokeWidth="1.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M3.33301 8H12.6663"
-          stroke="white"
+          stroke="#181818"
           strokeWidth="1.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
       </g>
       <defs>
-        <clipPath id="clip0_175_2524">
+        <clipPath id="clip0_1723_2417">
           <rect width="16" height="16" fill="white" />
         </clipPath>
       </defs>

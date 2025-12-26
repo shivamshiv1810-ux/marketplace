@@ -80,7 +80,7 @@ const ChangePasswordSection = () => {
       </div>
 
       <form onSubmit={formik.handleSubmit} className="mt-[20px]">
-        <div className="flex flex-col gap-[24px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[20px]">
           <BaseInput
             label={t("settingsPageConstants.changePassword.oldPassword")}
             name="oldPassword"

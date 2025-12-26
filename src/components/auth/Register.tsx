@@ -425,7 +425,7 @@ const Register = () => {
         footerClassName="py-4 px-6"
         headerClassName="py-4 px-6 text-lg font-semibold"
         footer={
-          <>
+          <div className="flex gap-[12px] justify-between">
             <BaseButton
               label={t("registerLabel.noContinue")}
               onClick={handleDontCancel}
@@ -443,7 +443,7 @@ const Register = () => {
               onClick={handleConfirmCancel}
               className="bg-transparent text-redPrimary border border-redPrimary rounded-lg px-6 py-2 font-medium hover:bg-red-50"
             />
-          </>
+          </div>
         }
       >
         <div className="space-y-4">

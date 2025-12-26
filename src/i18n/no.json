@@ -121,7 +121,10 @@
   "dashboardHeaderPageConstants": {
     "headerCardTitleActiveProjects": "Aktive prosjekter",
     "headerCardTitleTotalOffers": "Totalt antall tilbud",
-    "headerCardTitleCompleted": "Fullført"
+    "headerCardTitleCompleted": "Fullført",
+    "areYouSure": "Er du sikker?",
+    "logoutConfirmation": "Er du sikker på at du vil logge ut?",
+    "alert": "Varsel"
   },
   "dashboardCardConstants": {
     "dashboardNewProjectButtonText": "Publiser nytt prosjekt",
@@ -158,7 +161,13 @@
     "saveChanges": "Lagre endringer",
     "phone": "Telefon",
     "city": "By",
-    "selectCity": "Velg"
+    "selectCity": "Velg",
+    "companyName": "Firmanavn",
+    "addService": "Legg til tjeneste",
+    "addArea": "Legg til område",
+    "shareProfile" : "Del profil",
+    "selectService" : "Velg Tjeneste",
+    "selectArea" : "Velg Område"
   },
   "settingsPageConstants": {
     "changePassword": {
@@ -244,6 +253,31 @@
     "perClip": "per klipp",
     "sendRequestButtonText": "Send forespørsel",
     "clipUsageHistory": "Brukshistorikk for klipp"
+  },
+    "myOffersConstants" : {
+    "pending" : "I påvente av",
+    "accepted": "Godtatt",
+    "declined": "Avslått",
+    "all": "Alle",
+    "view": "Utsikt",
+    "edit": "Redigere",
+    "delete": "Slett",
+    "projectName": "Prosjektnavn",
+    "customer": "Kunde",
+    "offerPrice": "Tilbudspris",
+    "status": "Status",
+    "date": "Dato",
+    "searchOffers": "Søk etter tilbud...",
+    "noOffersFound": "Ingen tilbud funnet"
+  },
+    "baseTableConstants": {
+    "search": "Søk...",
+    "noRecordsFound": "Ingen poster funnet",
+    "filteredFrom": "(filtrert fra",
+    "totalEntries": "totalt antall oppføringer)",
+    "showing": "Viser",
+    "of": "av",
+    "entries": "oppføringer"
   },
   "projectsPageConstants": {
     "filters": "Filtre",

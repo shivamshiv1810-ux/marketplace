@@ -8,10 +8,14 @@ import { BellIcon, HamburgerIcon, CloseIcon } from "@/assets/icons/CommonIcons";
 import { getTranslationSync } from "@/i18n/i18n";
 import { trailingSlashRegex } from "../constants/Validation";
 import BaseButton from "../base/BaseButton";
-import { useAppSelector } from "@/lib/store/hooks";
+import BaseMenu from "../base/BaseMenu";
+import BaseModal from "../base/BaseModal";
+import { useAppSelector, useAppDispatch } from "@/lib/store/hooks";
 import { getHeaderNavItems } from "../constants/RoutePermissions";
 import user_image from "@/assets/images/user_dummy_image.png";
 import Image from "next/image";
+import { MenuItem } from "primereact/menuitem";
+import { clearToken, clearRole } from "@/lib/store/slices/authSlice";
 
 const t = (key: string, params?: Record<string, string>) => {
   return getTranslationSync(key, params);
@@ -68,8 +72,10 @@ const MobileNavLink = ({
 
 export default function DashboardHeader() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [showLogoutModal, setShowLogoutModal] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
+  const dispatch = useAppDispatch();
   const role = useAppSelector((state) => state.auth.role);
   const navigationItems = getHeaderNavItems(role);
 
@@ -87,6 +93,49 @@ export default function DashboardHeader() {
   const handleProfileClick = () => {
     router.push(routePath.profile);
   };
+
+  const handleSettingsClick = () => {
+    router.push(routePath.settings);
+  };
+
+  const handleLogoutClick = () => {
+    setShowLogoutModal(true);
+  };
+
+  const handleConfirmLogout = () => {
+    dispatch(clearToken());
+    dispatch(clearRole());
+    setShowLogoutModal(false);
+    router.push(routePath.logIn);
+  };
+
+  const handleCancelLogout = () => {
+    setShowLogoutModal(false);
+  };
+
+  const profileMenuItems: MenuItem[] = [
+    {
+      label: t("sidebarConstants.profile"),
+      command: handleProfileClick,
+      className: "border-0 bg-whitePrimary"
+    },
+    {
+      separator: true,
+    },
+    {
+      label: t("sidebarConstants.settings"),
+      command: handleSettingsClick,
+      className: "border-0 bg-whitePrimary"
+    },
+    {
+      separator: true,
+    },
+    {
+      label: t("sidebarConstants.logout"),
+      command: handleLogoutClick,
+      className: "text-redPrimary border-0 bg-whitePrimary",
+    },
+  ];
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
@@ -134,16 +183,17 @@ export default function DashboardHeader() {
                 <span className="absolute top-[5px] right-[8px] md:top-[12px] md:right-[10px] w-[8px] h-[8px] bg-redPrimary rounded-full"></span>
               </div>
 
-              <BaseButton
-                onClick={handleProfileClick}
-                className="w-[35px] h-[35px] md:w-[48px] md:h-[48px] rounded-full border-none p-0 overflow-hidden flex items-center justify-center cursor-pointer"
-              >
-                <Image
-                  src={user_image}
-                  alt={t("HeaderConstants.userImageAlt")}
-                  className="w-full h-full object-cover"
-                />
-              </BaseButton>
+              <BaseMenu items={profileMenuItems} id="profile_menu " className="p-2 rounded">
+                <BaseButton
+                  className="w-[35px] h-[35px] md:w-[48px] md:h-[48px] rounded-full border-none p-0 overflow-hidden flex items-center justify-center cursor-pointer"
+                >
+                  <Image
+                    src={user_image}
+                    alt={t("HeaderConstants.userImageAlt")}
+                    className="w-full h-full object-cover"
+                  />
+                </BaseButton>
+              </BaseMenu>
             </div>
           </div>
         </div>
@@ -194,6 +244,40 @@ export default function DashboardHeader() {
           </div>
         </aside>
       </div>
+
+      <BaseModal
+        visible={showLogoutModal}
+        onHide={handleCancelLogout}
+        header={t("dashboardHeaderPageConstants.alert")}
+        maxWidth="500px"
+        className="logout-modal"
+        contentClassName="py-2 px-3 w-[350px]"
+        footerClassName="py-4 px-6 rounded-b-lg w-[350px]"
+        headerClassName="py-4 px-6 text-center font-normal text-opacity-10 rounded-t-lg border-b w-[350px]"
+        footer={
+          <div className="flex gap-[12px] justify-between">
+            <BaseButton
+              label={t("commonConstants.cancel")}
+              onClick={handleCancelLogout}
+              className="bg-obsidianBlack bg-opacity-10 text-opacity-50 text-obsidianBlack border border-lightGrayGamma rounded-lg px-6 py-2 font-medium w-full"
+            />
+            <BaseButton
+              label={t("sidebarConstants.logout")}
+              onClick={handleConfirmLogout}
+              className="bg-redPrimary bg-opacity-10 text-redPrimary rounded-lg border-0 px-6 py-2 font-medium w-full"
+            />
+          </div>
+        }
+      >
+        <div className="space-y-2">
+          <h3 className="text-lg font-normal text-obsidianBlack text-titleSm text-center">
+            {t("dashboardHeaderPageConstants.areYouSure")}
+          </h3>
+          <p className="text-textSm text-obsidianBlack text-opacity-50 text-center">
+            {t("dashboardHeaderPageConstants.logoutConfirmation")}
+          </p>
+        </div>
+      </BaseModal>
     </>
   );
 }

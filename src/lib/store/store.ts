@@ -3,6 +3,7 @@ import { persistStore, persistReducer } from "redux-persist";
 import storageSession from "redux-persist/lib/storage/session";
 import authReducer from "./slices/authSlice";
 import projectSlice from "./slices/projectSlice";
+import offersSlice from "./slices/myOffersSlice";
 
 const authPersistConfig = {
   key: "auth",
@@ -13,6 +14,7 @@ const authPersistConfig = {
 const rootReducer = combineReducers({
   auth: persistReducer(authPersistConfig, authReducer),
   project: projectSlice,
+  offers: offersSlice,
 });
 
 export const store = configureStore({

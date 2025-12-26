@@ -4,6 +4,7 @@ import "./globals.css";
 import ToastProvider from "@/components/ToastProvider";
 import { Outfit } from "next/font/google";
 import ReduxProvider from "@/lib/store/ReduxProvider";
+import { PrimeReactProvider } from "primereact/api";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -23,8 +24,10 @@ export default function RootLayout({
         suppressHydrationWarning
       >
         <ReduxProvider>
-          <ToastProvider />
-          {children}
+          <PrimeReactProvider>
+            <ToastProvider />
+            {children}
+          </PrimeReactProvider>
         </ReduxProvider>
       </body>
     </html>

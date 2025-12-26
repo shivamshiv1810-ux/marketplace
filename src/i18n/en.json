@@ -121,7 +121,10 @@
   "dashboardHeaderPageConstants": {
     "headerCardTitleActiveProjects": "Active Projects",
     "headerCardTitleTotalOffers": "Total Offers",
-    "headerCardTitleCompleted": "Completed"
+    "headerCardTitleCompleted": "Completed",
+    "areYouSure": "Are you sure?",
+    "logoutConfirmation": "Are you sure want to logout?",
+    "alert": "Alert"
   },
   "dashboardCardConstants": {
     "dashboardNewProjectButtonText": "Post new project",
@@ -158,7 +161,13 @@
     "saveChanges": "Save Changes",
     "phone": "Phone",
     "city": "City",
-    "selectCity": "Select"
+    "selectCity": "Select",
+    "companyName" : "Company name",
+    "addService" : "Add Service",
+    "addArea" : "Add area",
+    "shareProfile" : "Share Profile",
+    "selectService" : "Select Service",
+    "selectArea" : "Select Area"
   },
   "settingsPageConstants": {
     "changePassword": {
@@ -244,6 +253,31 @@
     "perClip": "per clip",
     "sendRequestButtonText": "Send Request",
     "clipUsageHistory": "Clip Usage History"
+  },
+  "myOffersConstants" : {
+    "pending" : "Pending",
+    "accepted": "Accepted",
+    "declined": "Declined",
+    "all": "All",
+    "view": "View",
+    "edit": "Edit",
+    "delete": "Delete",
+    "projectName": "Project Name",
+    "customer": "Customer",
+    "offerPrice": "Offer Price",
+    "status": "Status",
+    "date": "Date",
+    "searchOffers": "Search offers...",
+    "noOffersFound": "No offers found"
+  },
+  "baseTableConstants": {
+    "search": "Search...",
+    "noRecordsFound": "No records found",
+    "filteredFrom": "(filtered from",
+    "totalEntries": "total entries)",
+    "showing": "Showing",
+    "of": "of",
+    "entries": "entries"
   },
   "projectsPageConstants": {
     "filters": "Filters",

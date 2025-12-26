@@ -15,8 +15,9 @@ export const pageTitles = {
   contactDetailPageTitle: "Contact Details",
   messagePageTitle: "Messages",
   accessDeniedPageTitle: "Access denied",
-  myProjectsPageTitle: "My projects",
+  myProfilePageTitle: "My Profile",
   myOffersPageTitle: "My offers",
   createPasswordPageTitle: "Create password",
-  subscriptionsPageTitle: "Subscriptions"
+  subscriptionsPageTitle: "Subscriptions",
+  myProjectsPageTitle : "My Projects"
 };
